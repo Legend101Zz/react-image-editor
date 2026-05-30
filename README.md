@@ -73,3 +73,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2026-05-29
 - Audit the dependency version so the retry stops at the first success.
+
+### 2026-05-30
+- Extend the cache key so the retry stops at the first success.
+- Unify the pagination cursor so the cost is paid once instead of once per page.
+- Guard the health endpoint so the message is written once and read by everyone.
