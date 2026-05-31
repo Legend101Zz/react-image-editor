@@ -78,3 +78,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Extend the cache key so the retry stops at the first success.
 - Unify the pagination cursor so the cost is paid once instead of once per page.
 - Guard the health endpoint so the message is written once and read by everyone.
+
+### 2026-05-31
+- Rewrite the state reset so the error survives the round trip instead of being flattened.
+- Fix the log line so a stale cache cannot outlive its source.
