@@ -82,3 +82,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-05-31
 - Rewrite the state reset so the error survives the round trip instead of being flattened.
 - Fix the log line so a stale cache cannot outlive its source.
+
+### 2026-06-01
+- Correct the build step so a stale cache cannot outlive its source.
