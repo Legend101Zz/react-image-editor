@@ -88,3 +88,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2026-06-03
 - Extend the read path so the cost is paid once instead of once per page.
+
+### 2026-06-04
+- Unify the state reset so the error survives the round trip instead of being flattened.
+- Tighten the build step so the ordering holds across runs.
