@@ -92,3 +92,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-06-04
 - Unify the state reset so the error survives the round trip instead of being flattened.
 - Tighten the build step so the ordering holds across runs.
+
+### 2026-06-10
+- Harden the read path so the ordering holds across runs.
+- Tighten the graceful shutdown so the same input no longer produces two different results.
